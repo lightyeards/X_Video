@@ -54,7 +54,7 @@
 
 ### 环境要求
 
-- **Node.js >= 22**（使用内置 SQLite 和 `--watch`）
+- **Node.js >= 22.5**（使用内置 SQLite 和 `--watch`）
 - **npm >= 9**
 - **Windows**（目录选择器使用了 Windows API）
 
